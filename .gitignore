@@ -1,0 +1,9 @@
+.DS_Store
+.venv/
+.tools/
+.tesseract-env/
+__pycache__/
+*.py[cod]
+
+visionmatrix_ai/outputs/*
+!visionmatrix_ai/outputs/.gitkeep

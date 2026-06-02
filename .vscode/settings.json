@@ -1,0 +1,53 @@
+{
+  "python.defaultInterpreterPath": "/Users/muhammadhafeez/Desktop/Internship Project - 04/.venv/bin/python",
+  "python.terminal.activateEnvironment": true,
+  "python.analysis.extraPaths": [
+    "${workspaceFolder}"
+  ],
+  "terminal.integrated.env.osx": {
+    "PATH": "/Users/muhammadhafeez/Desktop/Internship Project - 04/.venv/bin:${env:PATH}"
+  },
+  "terminal.integrated.defaultProfile.osx": "zsh",
+  "files.exclude": {
+    "**/.venv": true,
+    "**/__pycache__": true,
+    "**/*.pyc": true,
+    "**/.DS_Store": true
+  },
+  "code-runner.runInTerminal": true,
+  "code-runner.preserveFocus": false,
+  "code-runner.showExecutionMessage": true,
+  "code-runner.ignoreSelection": true,
+  "code-runner.fileDirectoryAsCwd": false,
+  "code-runner.clearPreviousOutput": true,
+  "code-runner.showRunIconInEditorTitleMenu": false,
+  "code-runner.showRunCommandInEditorContextMenu": false,
+  "code-runner.showRunCommandInExplorerContextMenu": false,
+  "code-runner.executorMap": {
+    "python": "cd \"/Users/muhammadhafeez/Desktop/Internship Project - 04\" && \"/Users/muhammadhafeez/Desktop/Internship Project - 04/.venv/bin/python\" -u"
+  },
+  "code-runner.executorMapByFileExtension": {
+    ".py": "cd \"/Users/muhammadhafeez/Desktop/Internship Project - 04\" && \"/Users/muhammadhafeez/Desktop/Internship Project - 04/.venv/bin/python\" -u"
+  },
+  "python.debugpy.debugJustMyCode": true,
+  "debug.internalConsoleOptions": "neverOpen",
+  "debug.console.closeOnEnd": false,
+  "python.terminal.activateEnvInCurrentTerminal": true,
+  "python.terminal.executeInFileDir": false,
+  "python.terminal.focusAfterLaunch": true,
+  "python.terminal.shellIntegration.enabled": false,
+  "python.terminal.launchArgs": [
+    "-u"
+  ],
+  "python.testing.pytestEnabled": false,
+  "python.testing.unittestEnabled": false,
+  "python.envFile": "${workspaceFolder}/.env",
+  "terminal.integrated.cwd": "${workspaceFolder}",
+  "terminal.integrated.defaultLocation": "view",
+  "terminal.integrated.enablePersistentSessions": false,
+  "terminal.integrated.persistentSessionReviveProcess": "never",
+  "workbench.panel.defaultLocation": "bottom",
+  "workbench.editorAssociations": {
+    "*.py": "default"
+  }
+}

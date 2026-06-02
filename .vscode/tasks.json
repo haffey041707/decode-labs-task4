@@ -1,0 +1,28 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Run VisionMatrix AI",
+      "type": "shell",
+      "command": "/Users/muhammadhafeez/Desktop/Internship Project - 04/.venv/bin/python",
+      "args": [
+        "-m",
+        "visionmatrix_ai"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "presentation": {
+        "reveal": "always",
+        "focus": true,
+        "panel": "new",
+        "clear": true
+      },
+      "problemMatcher": []
+    }
+  ]
+}
